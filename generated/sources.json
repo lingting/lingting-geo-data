@@ -34,8 +34,8 @@
   "phoneNumberMetadata": {
     "path": "libphonenumber/PhoneNumberMetadata.xml",
     "url": "https://raw.githubusercontent.com/google/libphonenumber/master/resources/PhoneNumberMetadata.xml",
-    "etag": "W/\"b577de8df7422bdf0e92901acb05fbbb1beb6ae777eb4b48bf46b62480fb16df\"",
-    "sha256": "e7dda62fd2845af5f695210e23a2fa61d53b298e98dc2049d78ea74d1d7b5df0",
+    "etag": "W/\"c3840ed55dd400d553a9278806ab0335e498ae53a150811781ba5944ad0dd7ba\"",
+    "sha256": "62cc44319b45a14c272aa2c9033ae5581f7e4b07f168b2301370612829e1e59e",
     "provenance": "Google libphonenumber (Apache-2.0)",
     "updated": false
   },
