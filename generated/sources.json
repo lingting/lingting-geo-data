@@ -42,8 +42,8 @@
   "flagIcons": {
     "path": "flag-icons",
     "url": "https://api.github.com/repos/lipis/flag-icons/releases/latest",
-    "etag": "W/\"0c8b8705acd4a18da74a803a0da03125df72442e8e4de43e16039601aa3d07b9\"",
-    "sha256": "8c32406bb5cee9d57be9472c6f7be2a534edc7fd09d9642324896b926b1d730f",
+    "etag": "W/\"5c438a27b6ee5023f473ceaa66a66fa80b39dbee56d90f56832b5bdcbf979da5\"",
+    "sha256": "332a106d173eb346009a12c3509d93bbccebbc656cb73bd50b989c6a33ae5db9",
     "provenance": "flag-icons (MIT)",
     "updated": false
   }
